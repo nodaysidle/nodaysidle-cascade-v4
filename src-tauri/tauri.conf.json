@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "NODAYSIDLE Cascade V4",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "identifier": "com.nodaysidle.cascade.v4",
   "build": {
     "beforeDevCommand": "npm run dev",

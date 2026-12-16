@@ -5,7 +5,7 @@
   <p>Local-first compiler + Claude Sonnet 5.5 review, repair, and kit-build verification loop. It actually works.</p>
 
   <p>
-    <a href="https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.0"><img src="https://img.shields.io/badge/release-v4.0.0-FFD60A?style=flat-square&labelColor=1f2328" alt="Release v4.0.0"></a>
+    <a href="https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.1"><img src="https://img.shields.io/badge/release-v4.0.1-FFD60A?style=flat-square&labelColor=1f2328" alt="Release v4.0.1"></a>
     <img src="https://img.shields.io/badge/Arch%20%2F%20Wayland%20%2F%20Hyprland-native-1f2328?style=flat-square&logo=archlinux&logoColor=1793d1" alt="Arch / Wayland / Hyprland">
     <img src="https://img.shields.io/badge/Tauri-2-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri 2">
     <img src="https://img.shields.io/badge/telemetry-none-4c8c6b?style=flat-square" alt="No telemetry">
@@ -23,14 +23,14 @@
 
 ## Install
 
-Download the Arch package (4.7 MiB) from the [v4.0.0 release](https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.0), check it, and install:
+Download the Arch package (4.7 MiB) from the [v4.0.1 release](https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.1), check it, and install:
 
 ```sh
 sha256sum -c --ignore-missing SHA256SUMS
-sudo pacman -U nodaysidle-cascade-v4-4.0.0-1-x86_64.pkg.tar.zst
+sudo pacman -U nodaysidle-cascade-v4-4.0.1-1-x86_64.pkg.tar.zst
 ```
 
-A Linux tarball (5.2 MiB) and a Debian/Ubuntu `.deb` (5.3 MiB) are on the same release page. Or build from source:
+A Linux tarball (5.1 MiB) and a Debian/Ubuntu `.deb` (5.3 MiB) are on the same release page. Or build from source:
 
 ```sh
 git clone https://github.com/nodaysidle/nodaysidle-cascade-v4.git

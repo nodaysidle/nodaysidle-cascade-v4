@@ -2493,7 +2493,7 @@ export function buildPacketManifest(packet: CompiledPacket, blueprint: SemanticB
   const staticSite = !!packet.graph.astroPlan?.staticSite
   return {
     schema: "nodaysidle.cascade.packet.v4",
-    compiler: { version: "4.0.0" },
+    compiler: { version: "4.0.1" },
     preset: { id: presetId, options: staticSite ? Object.fromEntries(Object.entries(options).filter(([key]) => key !== "adapter")) : options, capabilities: staticSite ? { ...PRESETS[presetId].capabilities, notifications: false, microphone: false, camera: false, location: false, network: false, fileAccess: "none" } : PRESETS[presetId].capabilities },
     blueprint,
     documents: Object.fromEntries(DOCUMENT_NAMES.map(name => [name, { sha256: packet.hashes[name]! }])),
