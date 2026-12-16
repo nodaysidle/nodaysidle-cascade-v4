@@ -10,5 +10,6 @@ dist/
 src-tauri/target/
 src-tauri/gen/
 
-# Local agent worktrees and settings
-.claude/
+# Local agent worktrees and settings; the repo skills are shared
+.claude/*
+!.claude/skills/
